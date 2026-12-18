@@ -1,0 +1,5 @@
+# Hugging Face dataset PeterJinGo/nq_hotpotqa_train, revision b7d80abfee334a7a91cb377544f09180d58b34f6, listed 2026-12-18
+path	bytes	sha256	check	stored_as	url
+.gitattributes	2461	-	not-copied	-	https://huggingface.co/datasets/PeterJinGo/nq_hotpotqa_train/resolve/b7d80abfee334a7a91cb377544f09180d58b34f6/.gitattributes
+test.parquet	70370337	30aa887b6d47e06e8c0f6f5307c88fe4e13461ac25a20ec0a5433ad7a4fe25dc	size+hf-lfs-sha256-verified	nq_hotpotqa_train	https://huggingface.co/datasets/PeterJinGo/nq_hotpotqa_train/resolve/b7d80abfee334a7a91cb377544f09180d58b34f6/test.parquet
+train.parquet	355663891	c3cc21e862a8469105de666101578cbff23cdc77e91a803cef102622c89cc4f6	size+hf-lfs-sha256-verified	nq_hotpotqa_train	https://huggingface.co/datasets/PeterJinGo/nq_hotpotqa_train/resolve/b7d80abfee334a7a91cb377544f09180d58b34f6/train.parquet
